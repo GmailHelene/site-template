@@ -1,0 +1,27 @@
+{
+  "info": {
+    "navn": "Bedriftsnavn",
+    "slagord": "Kort slagord her",
+    "kortBeskrivelse": "En kort, innbydende setning om bedriften.",
+    "telefon": "",
+    "epost": "",
+    "adresseGate": "",
+    "adressePostnr": "",
+    "bookingUrl": "",
+    "instagram": "",
+    "facebook": "",
+    "logo": "",
+    "bilde": ""
+  },
+  "tjenester": [
+    { "tittel": "Tjeneste 1", "beskrivelse": "Beskrivelse av tjenesten.", "pris": "" },
+    { "tittel": "Tjeneste 2", "beskrivelse": "Beskrivelse av tjenesten.", "pris": "" },
+    { "tittel": "Tjeneste 3", "beskrivelse": "Beskrivelse av tjenesten.", "pris": "" }
+  ],
+  "apningstider": [
+    { "dag": "Mandag–fredag", "tid": "09–17" },
+    { "dag": "Lørdag", "tid": "Etter avtale" },
+    { "dag": "Søndag", "tid": "Stengt" }
+  ],
+  "omOss": "Skriv litt om bedriften her – hvem dere er og hva som gjør dere spesielle."
+}

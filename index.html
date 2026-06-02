@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bedriftsnavn – nettside</title>
+  <meta name="description" content="Profesjonell nettside. Rediger denne teksten i portalen." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a href="#hovedinnhold" class="skip-link">Hopp til innhold</a>
+
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand"><span class="nav__brand-text" data-navn>Bedriftsnavn</span></a>
+      <nav class="nav__links" id="navLinks" aria-label="Hovedmeny">
+        <a href="#tjenester">Tjenester</a>
+        <a href="#om">Om oss</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Åpne meny" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="hovedinnhold">
+    <section class="hero">
+      <div class="hero__content">
+        <p class="eyebrow" data-slagord></p>
+        <h1 data-navn>Bedriftsnavn</h1>
+        <p class="hero__lead" data-kort></p>
+        <a href="#kontakt" class="btn" data-cta>Kontakt oss</a>
+      </div>
+    </section>
+
+    <section class="section" id="tjenester" aria-labelledby="t-tittel">
+      <div class="section__head"><p class="eyebrow">Tjenester</p><h2 id="t-tittel">Hva vi tilbyr</h2></div>
+      <div class="cards" id="tjenesteCards"></div>
+    </section>
+
+    <section class="section section--alt" id="om" aria-labelledby="o-tittel">
+      <div class="om">
+        <div class="om__media" id="omMedia" aria-hidden="true"><span class="om__placeholder">Bilde</span></div>
+        <div class="om__text"><p class="eyebrow">Om oss</p><h2 id="o-tittel">Litt om oss</h2><p data-omoss></p></div>
+      </div>
+    </section>
+
+    <section class="section" id="kontakt" aria-labelledby="k-tittel">
+      <div class="section__head"><p class="eyebrow">Kontakt</p><h2 id="k-tittel">Ta kontakt</h2></div>
+      <div class="kontakt">
+        <div class="kontakt__info">
+          <ul class="kontakt__list">
+            <li><span>Adresse</span><strong data-adresse>—</strong></li>
+            <li><span>Telefon</span><strong><a data-tel href="#">—</a></strong></li>
+            <li><span>E-post</span><strong><a data-epost href="#">—</a></strong></li>
+          </ul>
+          <h3>Åpningstider</h3>
+          <ul class="kontakt__hours" id="apningstider"></ul>
+          <div class="kontakt__social" id="social"></div>
+        </div>
+        <div class="kontakt__map"><iframe id="kart" title="Kart" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__brand" data-navn>Bedriftsnavn</p>
+    <p class="footer__credit">Nettside av <a href="https://helene.cloud" target="_blank" rel="noopener">helene.cloud</a></p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
