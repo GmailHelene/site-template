@@ -19,9 +19,9 @@
     { "tittel": "Tjeneste 3", "beskrivelse": "Beskrivelse av tjenesten.", "pris": "" }
   ],
   "apningstider": [
-    { "dag": "Mandag–fredag", "tid": "09–17" },
+    { "dag": "Mandag-fredag", "tid": "09-17" },
     { "dag": "Lørdag", "tid": "Etter avtale" },
     { "dag": "Søndag", "tid": "Stengt" }
   ],
-  "omOss": "Skriv litt om bedriften her – hvem dere er og hva som gjør dere spesielle."
+  "omOss": "Skriv litt om bedriften her, hvem dere er og hva som gjør dere spesielle."
 }

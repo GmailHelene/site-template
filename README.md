@@ -14,7 +14,7 @@ Innholdet ligger i `content/innhold.json` og redigeres i portalen (ingen koding)
    ```
 4. I portalen: «+ Ny side» → hak av **«Opprett GitHub-repo automatisk fra mal»**.
 
-## Skjemaet (lim inn i portalen ved «Ny side» – allerede forhåndsutfylt)
+## Skjemaet (lim inn i portalen ved «Ny side», allerede forhåndsutfylt)
 ```json
 [
   {"name":"info","label":"Generell info","type":"object","fields":[
@@ -45,7 +45,7 @@ Innholdet ligger i `content/innhold.json` og redigeres i portalen (ingen koding)
 ```
 
 ## Galleri (flere bilder)
-Vil du ha et bildegalleri, legg til dette feltet i skjemaet – editoren håndterer det automatisk:
+Vil du ha et bildegalleri, legg til dette feltet i skjemaet, editoren håndterer det automatisk:
 ```json
 {"name":"galleri","label":"Bildegalleri","type":"list","itemLabel":"Bilde","fields":[
   {"name":"bilde","label":"Bilde","type":"image"}

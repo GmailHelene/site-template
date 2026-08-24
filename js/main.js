@@ -29,10 +29,12 @@
     const omEl = $("[data-omoss]");
     if (omEl) omEl.innerHTML = D.omOss || ""; // støtter rik tekst
 
+    // Skjul hele kontaktraden når feltet mangler, så tomme felt ikke gir løse komma på siden.
+    const hideRow = (el) => { const rad = el.closest("li"); if (rad) rad.hidden = true; };
     const adresse = [info.adresseGate, info.adressePostnr].filter(Boolean).join(", ");
-    setText("[data-adresse]", adresse || "—");
-    $$("[data-tel]").forEach((a) => { if (info.telefon) { a.textContent = info.telefon; a.href = "tel:" + info.telefon.replace(/\s/g, ""); } });
-    $$("[data-epost]").forEach((a) => { if (info.epost) { a.textContent = info.epost; a.href = "mailto:" + info.epost; } });
+    $$("[data-adresse]").forEach((el) => { if (adresse) { el.textContent = adresse; } else hideRow(el); });
+    $$("[data-tel]").forEach((a) => { if (info.telefon) { a.textContent = info.telefon; a.href = "tel:" + info.telefon.replace(/\s/g, ""); } else hideRow(a); });
+    $$("[data-epost]").forEach((a) => { if (info.epost) { a.textContent = info.epost; a.href = "mailto:" + info.epost; } else hideRow(a); });
 
     const cta = $("[data-cta]");
     if (cta && info.bookingUrl) { cta.href = info.bookingUrl; cta.target = "_blank"; cta.rel = "noopener"; cta.textContent = "Bestill time"; }
